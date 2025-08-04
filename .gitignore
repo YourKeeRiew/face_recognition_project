@@ -1,0 +1,5 @@
+# Ignore dataset and virtual environment folders
+/dataset/
+/dataset_filtered/
+/dataset_raw/
+/venv-py310/
